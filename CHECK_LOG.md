@@ -12,3 +12,4 @@ Every automated run of the monitor, whether or not the PDF changed. Newest entri
 - 2026-10-08: unchanged (sha256 62cda116c720..., matches snapshots/data-file-inventory-2026-09-11.pdf)
 - 2026-10-22: diffed (20 added, 0 removed, 118 modified)
 - 2026-11-08: unchanged (sha256 344eba1a6140..., matches snapshots/data-file-inventory-2026-10-22.pdf)
+- 2026-11-15: diffed (13 added, 0 removed, 125 modified)

@@ -2,6 +2,285 @@
 
 History of changes to the Census Bureau's administrative data file inventory PDF, newest first. See README.md for how row identity works and what a removed row does and does not mean.
 
+## 2026-11-15
+
+Compared [`data-file-inventory-2026-10-22.pdf`](snapshots/data-file-inventory-2026-10-22.pdf) (955 rows) to [`data-file-inventory-2026-11-15.pdf`](snapshots/data-file-inventory-2026-11-15.pdf) (968 rows).
+
+**13 added, 0 removed, 125 modified.**
+
+### Added (13)
+
+- Bridgetree Marketing Solutions — Nationwide Movers Data
+- Bridgetree Marketing Solutions — Voters Data
+- Harvard University — Workforce Data -Bottom Line File
+- Harvard University — Workforce Data -MLT file
+- ICE Data Services Housing Data — ICE Data Services Housing - Assessment
+- ICE Data Services Housing Data — ICE Data Services Housing- Assessment History
+- ICE Data Services Housing Data — ICE Data Services Housing- Climate Risk Score
+- ICE Data Services Housing Data — ICE Data Services Housing- Release of Mortgage Data
+- ICE Data Services Housing Data — ICE Data Services Housing-Notice of Delinquency (Pre Foreclosure)
+- ICE Data Services Housing Data — ICE Data Services Housing-Stand- alone Mortage
+- ICE Data Services Housing Data — ICE Data Services Housing-Value Range Express
+- InfoUSA Marketing Inc — Business Contact Information
+- United States Postal Service — PO Boxes
+
+### Modified (125)
+
+- Alabama (AL) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Arizona (AZ) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Arkansas (AR) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- California (CA) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Center for Medicare and Medicaid Services — Medicare Enrollment Database (EDB)
+  - `new_years_received`: '2026' → ''
+- Center for Medicare and Medicaid Services — Medicare Master Beneficiary Summary File (MBSF)
+  - `new_years_received`: '2025 2025q2-4; 2026 2026q1' → ''
+- Center for Medicare and Medicaid Services — Medicare Master Beneficiary Summary File Chronic Condition
+  - `new_years_received`: '1999 ; 2000 ; 2001 ; 2002 ; 2003 ; 2004 ; 2005 ; 2006 ; 2007 ; 2008 ; 2009 ; 2010 ; 2011 ; 2012 ; 2013 ; 2014 ; 2015 ; 2016 ; 2017 ; 2018 ; 2019 ; 2020 ; 2021 ; 2022 ; 2023 ; 2024' → ''
+- Center for Medicare and Medicaid Services — Medicare Master Beneficiary Summary File Cost and Use
+  - `new_years_received`: '1999 ; 2000 ; 2001 ; 2002 ; 2003 ; 2004 ; 2005 ; 2006 ; 2007 ; 2008 ; 2009 ; 2010 ; 2011 ; 2012 ; 2013 ; 2014 ; 2015 ; 2016 ; 2017 ; 2018 ; 2019 ; 2020 ; 2021 ; 2022 ; 2023 ; 2024' → ''
+- Center for Medicare and Medicaid Services — Medicare Master Beneficiary Summary File Part A/B Eligibility
+  - `new_years_received`: '1999 ; 2000 ; 2001 ; 2002 ; 2003 ; 2004 ; 2005 ; 2006 ; 2007 ; 2008 ; 2009 ; 2010 ; 2011 ; 2012 ; 2013 ; 2014 ; 2015 ; 2016 ; 2017 ; 2018 ; 2019 ; 2020 ; 2021 ; 2022 ; 2023 ; 2024' → ''
+- Colorado (CO) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Connecticut (CT) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Delaware (DE) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- District of Columbia (DC) — District of Columbia SNAP and TANF
+  - `years_available`: '2020' → '2020; 2021; 2022; 2023; 2024; 2025'
+  - `new_years_received`: '' → '2021 ; 2022 ; 2023 ; 2024 ; 2025'
+- District of Columbia (DC) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Florida (FL) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Georgia (GA) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Georgia (GA) — SNAP
+  - `new_years_received`: '2025' → ''
+- Georgia (GA) — SNAP Case File
+  - `new_years_received`: '2025' → ''
+- Georgia (GA) — SNAP Individual Client File
+  - `new_years_received`: '2025' → ''
+- Georgia (GA) — TANF
+  - `new_years_received`: '2025' → ''
+- Harvard University — Habitat for Humanity
+  - `new_years_received`: '2026 202607' → ''
+- Harvard University — Harvard Gallop Daily Poll Data
+  - `new_years_received`: '2008-2017 a' → ''
+- Harvard University — Long Term Charter (LTC)
+  - `years_available`: '1994-2022; 2004-2021; 2005-2026' → '1994-2022; 2002-2022; 2004-2021; 2005-2026; 2024'
+- Harvard University — Workforce Data-Job Train File
+  - `new_years_received`: '2001-2026' → ''
+- Hawaii (HI) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Housing and Urban Development (HUD) — CCD Rapid Cycle Evaluation Report
+  - `new_years_received`: '2024 202406' → ''
+- Housing and Urban Development (HUD) — Community Choice Demonstration(CCD) -Phase1
+  - `new_years_received`: '2025 202506' → ''
+- Housing and Urban Development (HUD) — Household File
+  - `new_years_received`: '2025' → ''
+- Housing and Urban Development (HUD) — Member File
+  - `new_years_received`: '2025' → ''
+- ICE Data Services Housing Data — ICE Data Services Housing -Parcel Boundary
+  - `new_years_received`: '2026 202609' → ''
+- ICE Data Services Housing Data — ICE Data Services Housing- Assignment
+  - `new_years_received`: '2026 202608' → ''
+- ICE Data Services Housing Data — ICE Data Services Housing- Climate Data
+  - `new_years_received`: '2026 202608' → ''
+- ICE Data Services Housing Data — ICE Data Services Housing-Active Loan
+  - `new_years_received`: '2026 202608' → ''
+- ICE Data Services Housing Data — ICE Data Services Housing-Climate Core
+  - `new_years_received`: '2026 202608' → ''
+- ICE Data Services Housing Data — ICE Data Services Housing-Master Address
+  - `new_years_received`: '2026 202608' → ''
+- Idaho (ID) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Illinois (IL) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Indiana (IN) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Internal Revenue Service (IRS) — Form 1040 Returns
+  - `new_years_received`: 'ty2025 202634' → 'ty2025 202639'
+- Internal Revenue Service (IRS) — Form 1098 Mortgage Interest Statement
+  - `new_years_received`: 'ty2025 202633' → ''
+- Internal Revenue Service (IRS) — Form 1098E Student Loan Interest
+  - `new_years_received`: 'ty2025 202633' → ''
+- Internal Revenue Service (IRS) — Form 1098T Tuition Statement
+  - `new_years_received`: 'ty2025 202633' → ''
+- Internal Revenue Service (IRS) — Form 1099 Returns (Information Returns)
+  - `new_years_received`: 'ty2025 202619; ty2025 202633' → 'ty2025 202637'
+- Internal Revenue Service (IRS) — Form 1099-R Returns (Information Returns)
+  - `new_years_received`: 'ty2025 202633' → ''
+- Internal Revenue Service (IRS) — Form 1099G Certain Government Payments
+  - `new_years_received`: 'ty2025 202633' → ''
+- Internal Revenue Service (IRS) — Form 1099K Payment Card and Third Party Network
+  - `new_years_received`: 'ty2025 202633' → ''
+- Internal Revenue Service (IRS) — Form 1099NEC Nonemployee Compensation
+  - `new_years_received`: 'ty2025 202633' → ''
+- Internal Revenue Service (IRS) — Form 1099Q Payments from Qualified Education Programs
+  - `new_years_received`: 'ty2025 202633' → ''
+- Internal Revenue Service (IRS) — Form 3921 Incentive Stock Options
+  - `new_years_received`: 'ty2025 202633' → ''
+- Internal Revenue Service (IRS) — Form 5498 IRA Contribution Information
+  - `new_years_received`: 'ty2025 202633' → ''
+- Internal Revenue Service (IRS) — Form 5498SA HAS, Archer MSA, or Medicare Advantage MSA Information
+  - `new_years_received`: 'ty2025 202633' → ''
+- Internal Revenue Service (IRS) — Form 6765 -Credit for Increasing Research Activities
+  - `years_available`: '2025' → '2025; 2026'
+  - `new_years_received`: '' → '2026 202626'
+- Internal Revenue Service (IRS) — Form W-2
+  - `years_available`: '202619; ty1999; ty2000; ty2001; ty2002; ty2003; ty2004; ty2005; ty2006; ty2007; ty2008; ty2009; ty2010; ty2011; ty2012; ty2013; ty2014; ty2015; ty2016; ty2017; ty2018; ty2019; ty2020; ty2021; ty2022; ty2023; ty2023; ty2024; TY2025' → '202619; ty1999; ty2000; ty2001; ty2002; ty2003; ty2004; ty2005; ty2006; ty2007; ty2008; ty2009; ty2010; ty2011; ty2012; ty2013; ty2014; ty2015; ty2016; ty2017; ty2018; ty2019; ty2020; ty2021; ty2022; ty2023; ty2023; ty2024; ty2025'
+  - `new_years_received`: 'ty2025 202633' → 'ty2023 202429; ty2024 202523; ty2025 202637; ty2025 202641'
+- Internal Revenue Service (IRS) — Forms 1120, 1120F, 1120L, 1120- PC, 1120-RIC, 1120-REIT, 990-R (formerly 990), 990-RZ (formerly 990-EZ), 990-PF, 1120-C (formerly 990-C), 6765, 851, 1096, 990-N
+  - `new_years_received`: '2026 202634; 2026 202635; 2026 202636; 2026 202637' → '2026 202638; 2026 202639; 2026 202640; 2026 202641'
+- Internal Revenue Service (IRS) — Forms 941, 941PR, 941SS, 943, 943PR, 944, 944-SP, 944-PR, 944- SS
+  - `new_years_received`: '2026 202634; 2026 202635; 2026 202636; 2026 202637' → '2026 202638; 2026 202639; 2026 202640; 2026 202641'
+- Internal Revenuw Service (IRS) — Form 1041-K1Beneficiary's Share of Income, Deductions, Credits
+  - `new_years_received`: 'ty2025 202633' → ''
+- Iowa (IA) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Kansas (KS) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Kentucky (KY) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Louisiana (LA) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Maine (ME) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Maine Unity Environmental University (MUEU) — Degree Data
+  - `new_years_received`: '2001-2026' → ''
+- Maryland (MD) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Massachusetts (MA) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Minnesota (MN) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Mississippi (MS) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Missouri (MO) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Montana (MT) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Nebraska (NE) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Nevada (NV) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- New Hampshire (NH) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- New Jersey (NJ) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- New Mexico (NM) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- New York (NY) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- New York City Department of Education — Enrollment Data
+  - `new_years_received`: '2004-2005 ; 2005-2006 ; 2006-2007 ; 2007- 2008 ; 2008-2009 ; 2008-2024 ; 2009-2010 ; 2010-2011 ; 2011- 2012 ; 2012-2013 ; 2013 ; 2013-2014 ; 2014 ; 2014-2015 ; 2015 ; 2015-2016 ; 2016 ; 2016-2017 ; 2017 ; 2017-2018 ; 2018 ; 2018-2019 ; 2019 ; 2019-2020 ; 20' → ''
+- Nielsen Consumer Spending — Nielsen Consumer Spending- Panel File
+  - `new_years_received`: '2026 202607a; 2026 202608' → ''
+- Nielsen Consumer Spending — Nielsen Consumer Spending- Product File
+  - `new_years_received`: '2026 202607a; 2026 202608' → ''
+- Nielsen Consumer Spending — Nielsen Consumer Spending- Purchase File
+  - `new_years_received`: '2026 202607a; 2026 202608' → ''
+- Nielsen Consumer Spending — Nielsen Consumer Spending- Retailer File
+  - `new_years_received`: '2026 202607a; 2026 202608' → ''
+- North Carolina (NC) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- North Dakota (ND) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Northern Michigan University (NMU) — Degree Data
+  - `new_years_received`: '2001-2024' → ''
+- Ohio (OH) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Ohio Department of Higher Education — Degree Data
+  - `new_years_received`: '2001-2025a 2001- 2025a' → ''
+- Ohio Department of Higher Education — Demographic Data
+  - `new_years_received`: '2001-2025a 2001- 2025a' → ''
+- Ohio Department of Higher Education — Enrollment Data
+  - `new_years_received`: '2001-2025a 2001- 2025a' → ''
+- Oklahoma (OK) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Oregon (OR) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- PSEO Alabama Auburn University (AAU) — Degree Data
+  - `new_years_received`: '2001-2026' → ''
+- PSEO Alabama Auburn University (AAU) — Demographic Data
+  - `new_years_received`: '2001-2026' → ''
+- Pennsylvania (PA) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Puerto Rico (PR) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Rhode Island (RI) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Safegraph — Safegraph Place Brand Info File
+  - `new_years_received`: '' → '2026 202609'
+- Safegraph — Safegraph Place Core POI File
+  - `new_years_received`: '' → '2026 202609'
+- Safegraph — Safegraph Spend Patterns File
+  - `new_years_received`: '' → '2026 202609'
+- Safegraph — Safegraph Transaction Panel Summary File
+  - `new_years_received`: '' → '2026 202609; 2026 202610'
+- Social Security Administration (SSA) — Supplemental Security Record (SSR) National Files
+  - `new_years_received`: '2026' → ''
+- South Carolina (SC) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202504' → ''
+- South Dakota (SD) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Tennessee (TN) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Texas (TX) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- United States Postal Service — National Change of Address (NCOA)
+  - `new_years_received`: '2026 202609' → '2026 202610'
+- University of Michigan — CJARS Adjudication
+  - `new_years_received`: '2026 2026q2' → ''
+- University of Michigan — CJARS Arrest
+  - `new_years_received`: '2026 2026q2' → ''
+- University of Michigan — CJARS Coverage
+  - `new_years_received`: '2026 2026q2' → ''
+- University of Michigan — CJARS Demographic Data
+  - `new_years_received`: '2026 2026q2' → ''
+- University of Michigan — CJARS Driving Under Influence
+  - `new_years_received`: '2026 2026q2' → ''
+- University of Michigan — CJARS Incarceration
+  - `new_years_received`: '2026 2026q2' → ''
+- University of Michigan — CJARS Parole
+  - `new_years_received`: '2026 2026q2' → ''
+- University of Michigan — CJARS Probation
+  - `new_years_received`: '2026 2026q2' → ''
+- University of Michigan — CJARS Roster Data
+  - `new_years_received`: '2026 2026q2' → ''
+- University of Michigan — Center for Improving Value in Health Care
+  - `new_years_received`: '2012-2024' → ''
+- University of Wyoming — Demographic Data
+  - `new_years_received`: '2023-2025' → ''
+- University of Wyoming — Enrollment Data
+  - `new_years_received`: '2023-2025' → ''
+- Utah (UT) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Utah (UT) — SNAP/TANF
+  - `years_available`: '2012; 2013; 2014; 2015; 2016; 2017; 2018; 2019; 2020; 2021; 2022; 2023; 2024' → '2012; 2013; 2014; 2015; 2016; 2017; 2018; 2019; 2020; 2021; 2022; 2023; 2024; 2025'
+  - `new_years_received`: '' → '2025'
+- Vermont (VT) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Vermont (VT) — PSEO Degree Data
+  - `new_years_received`: '2002-2026' → ''
+- Vermont (VT) — PSEO Demographic Data
+  - `new_years_received`: '2002-2026' → ''
+- Virginia (VA) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Washington (WA) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- West Virginia (WV) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+- Wisconsin (WI) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202504' → ''
+- Wyoming (WY) — Employment and Wage (ES202)
+  - `new_years_received`: '2025 202503a; 2025 202504' → ''
+
 ## 2026-10-22
 
 Compared [`data-file-inventory-2026-09-11.pdf`](snapshots/data-file-inventory-2026-09-11.pdf) (935 rows) to [`data-file-inventory-2026-10-22.pdf`](snapshots/data-file-inventory-2026-10-22.pdf) (955 rows).
