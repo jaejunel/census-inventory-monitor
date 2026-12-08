@@ -152,3 +152,10 @@ def test_end_to_end_parse_error_via_layout_change(tmp_path):
 
     with pytest.raises(ParseError):
         parse_pdf(path)
+
+
+@pytest.mark.parametrize("value", ["third-party", "Third-Party", "third_party", "Third  Party"])
+def test_hyphenated_third_party_is_a_real_label_not_a_leak(value):
+    """Regression (2026-12-08): the source printed "third-party" as a group
+    heading and the guard refused the whole edition."""
+    assert _looks_like_entity_type(value)

@@ -235,10 +235,12 @@ def _rows_from_lines(lines: list[Line]) -> list[dict[str, str]]:
 
 def _looks_like_entity_type(value: str) -> bool:
     """True if `value` loosely matches one of config.CANONICAL_ENTITY_TYPES
-    -- case-insensitively, and allowing a handful of extra characters so a
-    small in-source typo (e.g. "Othere") still passes, but a whole
-    unrelated sentence (e.g. a leaked footer line) does not."""
-    normalized = value.strip().lower()
+    -- case-insensitively, treating hyphens and underscores as spaces (the
+    2026-12-08 edition prints "third-party"), and allowing a handful of
+    extra characters so a small in-source typo (e.g. "Othere") still
+    passes, but a whole unrelated sentence (e.g. a leaked footer line) does
+    not. The extracted value itself is kept exactly as the source has it."""
+    normalized = re.sub(r"[-_\s]+", " ", value.strip().lower())
     for canonical in config.CANONICAL_ENTITY_TYPES:
         c = canonical.lower()
         if c in normalized and len(normalized) <= len(c) + config.ENTITY_TYPE_TYPO_SLACK:

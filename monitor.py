@@ -47,36 +47,25 @@ def cmd_run(args: argparse.Namespace) -> int:
     unchanged, latest = check_hash_against_latest(fetched.sha256)
 
     if unchanged:
+        # A parse error or guard trip leaves a saved snapshot with no trusted
+        # extraction. Try it again with the current code, so that fixing the
+        # parser recovers the edition and an unfixed failure stays loud.
+        ext = latest_extracted()
+        if ext is None or ext[0] < latest[0]:
+            print(f"Retrying the unresolved snapshot from {latest[0]}.")
+            with open(latest[1], "rb") as f:
+                content = f.read()
+            return _report_outcome(process_snapshot(content, latest[0]))
         changelog.append_check_log(
             f"- {args.date}: unchanged (sha256 {fetched.sha256[:12]}..., "
             f"matches {latest[1]})"
         )
         print("No change since the last recorded snapshot.")
-        # Even though nothing changed, don't let a silently-unresolved
-        # failure from a previous run hide behind "nothing to do" forever.
-        return _check_unresolved_backlog()
+        return 0
 
     print(f"Content changed (or no prior snapshot) -- processing as {args.date}.")
     outcome = process_snapshot(fetched.content, args.date)
     return _report_outcome(outcome)
-
-
-def _check_unresolved_backlog() -> int:
-    snap = latest_snapshot()
-    ext = latest_extracted()
-    snap_date = snap[0] if snap else None
-    ext_date = ext[0] if ext else None
-    if snap_date is not None and snap_date != ext_date:
-        print(
-            f"WARNING: the latest snapshot ({snap_date}) was never turned "
-            f"into a successful diff (latest successful extraction is "
-            f"{ext_date!r}). A previous run's parse failure or churn-guard "
-            f"trip is still unresolved -- see CHECK_LOG.md and "
-            f"extracted/*.suspect.csv.",
-            file=sys.stderr,
-        )
-        return 1
-    return 0
 
 
 def _report_outcome(outcome) -> int:

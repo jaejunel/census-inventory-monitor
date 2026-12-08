@@ -115,3 +115,42 @@ def test_latest_entry_extracts_only_the_newest_section(tmp_path, monkeypatch):
     assert entry.startswith("## 2026-02-01")
     assert "## 2026-01-01" not in entry
     assert "File 020" in entry  # the addition from the newer diff
+
+
+def _run_monitor(monkeypatch, content, date):
+    """Drive monitor.cmd_run with the network replaced by `content`."""
+    import argparse
+    import monitor
+    from inventory_monitor.fetch import sha256_bytes
+
+    class Fetched:
+        pass
+
+    fetched = Fetched()
+    fetched.content, fetched.sha256 = content, sha256_bytes(content)
+    monkeypatch.setattr(monitor, "fetch_live_pdf", lambda: fetched)
+    return monitor.cmd_run(argparse.Namespace(date=date))
+
+
+def test_failed_snapshot_is_reprocessed_once_the_parser_is_fixed(tmp_path, monkeypatch):
+    from inventory_monitor.parse import ParseError
+
+    monkeypatch.chdir(tmp_path)
+    first = _pdf_bytes(tmp_path, "a.pdf", [_row(i) for i in range(10)])
+    second = _pdf_bytes(tmp_path, "b.pdf", [_row(i) for i in range(11)])
+    assert _run_monitor(monkeypatch, first, "2026-11-08") == 0
+
+    real_parse = pipeline.parse_pdf
+
+    def broken(path):
+        raise ParseError("simulated")
+
+    monkeypatch.setattr(pipeline, "parse_pdf", broken)
+    assert _run_monitor(monkeypatch, second, "2026-12-08") == 1
+    assert _run_monitor(monkeypatch, second, "2026-12-09") == 1  # still loud
+
+    monkeypatch.setattr(pipeline, "parse_pdf", real_parse)       # "fix" the parser
+    assert _run_monitor(monkeypatch, second, "2026-12-10") == 0
+    # recovered under the date the edition was fetched, not the retry date
+    assert os.path.exists("extracted/inventory-2026-12-08.csv")
+    assert "## 2026-12-08" in open("CHANGELOG.md").read()
