@@ -2,6 +2,135 @@
 
 History of changes to the Census Bureau's administrative data file inventory PDF, newest first. See README.md for how row identity works and what a removed row does and does not mean.
 
+## 2026-12-08
+
+Compared [`data-file-inventory-2026-11-15.pdf`](snapshots/data-file-inventory-2026-11-15.pdf) (968 rows) to [`data-file-inventory-2026-12-08.pdf`](snapshots/data-file-inventory-2026-12-08.pdf) (968 rows).
+
+**3 added, 3 removed, 45 modified.**
+
+### Added (3)
+
+- Census — NCVS Crosswalk
+- L2 Enhanced Voter Data — L2 Voters Enhanced Data
+- L2 Enhanced Voter Demographic Data — L2 Voter Enhanced Demographic Data
+
+### Removed (3)
+
+- Center for Medicare and Medicaid Services — Medicare Master Beneficiary Summary File Chronic Condition
+- Center for Medicare and Medicaid Services — Medicare Master Beneficiary Summary File Cost and Use
+- Center for Medicare and Medicaid Services — Medicare Master Beneficiary Summary File Part A/B Eligibility
+
+### Modified (45)
+
+- Bridgetree Marketing Solutions — Nationwide Movers Data
+  - `new_years_received`: '2026 202609' → ''
+- Bridgetree Marketing Solutions — Voters Data
+  - `new_years_received`: '2024 ; 2025 ; 2026 202608; 2026 202609' → ''
+- Department of Homeland Security — Immigration and Customs Enforcement Student and Exchange Visitor Program Data
+  - `years_available`: '2013; 2013-2018; 2013-2020; 2014; 2015; 2016; 2017; 2018; 2019; 2020; 2020a; 2021; 2022; 2023; 2024; 2025; 2026' → '2013; 2013-2018; 2013-2020; 2014; 2015; 2016; 2017; 2018; 2019; 2020; 2020a; 2021; 2022; 2023; 2024; 2025; 2026; 202601-202609'
+  - `new_years_received`: '' → '202601-202609 202601-202609'
+- District of Columbia (DC) — District of Columbia SNAP and TANF
+  - `new_years_received`: '2021 ; 2022 ; 2023 ; 2024 ; 2025' → ''
+- Harvard University — Workforce Data -Bottom Line File
+  - `new_years_received`: '1997-2017' → ''
+- Harvard University — Workforce Data -MLT file
+  - `new_years_received`: '2022-2023' → ''
+- ICE Data Services Housing Data — ICE Data Services Housing- Assessment History
+  - `new_years_received`: '2024 ; 2025 ; 2026' → '2024'
+- ICE Data Services Housing Data — ICE Data Services Housing- Climate Risk Score
+  - `new_years_received`: '2026 202608' → ''
+- ICE Data Services Housing Data — ICE Data Services Housing- Release of Mortgage Data
+  - `years_available`: '2026' → '2026; 202608'
+  - `new_years_received`: '2026 202608' → '202608 202608'
+- ICE Data Services Housing Data — ICE Data Services Housing-Notice of Delinquency (Pre Foreclosure)
+  - `years_available`: '2026' → '2026; 202608'
+  - `new_years_received`: '2026 202608' → '202608 202608'
+- ICE Data Services Housing Data — ICE Data Services Housing-Stand- alone Mortage
+  - `new_years_received`: '2026 202608' → ''
+- ICE Data Services Housing Data — ICE Data Services Housing-Value Range Express
+  - `new_years_received`: '2026 202608' → ''
+- InfoUSA Marketing Inc — Business Contact Information
+  - `years_available`: '2026' → '2026; 202610; 202611'
+  - `new_years_received`: '2026 202609' → '202610 202610; 202611 202611'
+- Internal Revenue Service (IRS) — Earned Income Tax Credit (EITC)
+  - `years_available`: '2018-2021; 2018a; 2019a; 2020; 2021; 2022; 2024; ty2014_2016; ty2014_ 2023; ty2022; ty2023' → '2018-2021; 2018a; 2019a; 2020; 2021; 2022; 2024; 2025; ty2014_2016; ty2014 _2023; ty2022; ty2023; ty21a; ty22a; ty23a; ty24'
+  - `new_years_received`: '' → '2025 ; ty21a ; ty22a ; ty23a ; ty24 ty24'
+- Internal Revenue Service (IRS) — Form 1040 Returns
+  - `new_years_received`: 'ty2025 202639' → 'ty2025 202643'
+- Internal Revenue Service (IRS) — Form 1098E Student Loan Interest
+  - `new_years_received`: '' → 'ty2025 202637'
+- Internal Revenue Service (IRS) — Form 1098T Tuition Statement
+  - `new_years_received`: '' → 'ty2025 202637'
+- Internal Revenue Service (IRS) — Form 1099 Returns (Information Returns)
+  - `new_years_received`: 'ty2025 202637' → 'ty2025 ty2025 202641'
+- Internal Revenue Service (IRS) — Form 1099G Certain Government Payments
+  - `new_years_received`: '' → 'ty2025 202637'
+- Internal Revenue Service (IRS) — Form 1099K Payment Card and Third Party Network
+  - `new_years_received`: '' → 'ty2025 202637'
+- Internal Revenue Service (IRS) — Form 1099NEC Nonemployee Compensation
+  - `new_years_received`: '' → 'ty2025 202637'
+- Internal Revenue Service (IRS) — Form 1099Q Payments from Qualified Education Programs
+  - `new_years_received`: '' → 'ty2025 202637'
+- Internal Revenue Service (IRS) — Form 3921 Incentive Stock Options
+  - `new_years_received`: '' → 'ty2025 202637'
+- Internal Revenue Service (IRS) — Form 5498 IRA Contribution Information
+  - `new_years_received`: '' → 'ty2025 202637'
+- Internal Revenue Service (IRS) — Form 5498SA HAS, Archer MSA, or Medicare Advantage MSA Information
+  - `new_years_received`: '' → 'ty2025 202637'
+- Internal Revenue Service (IRS) — Form 6765 -Credit for Increasing Research Activities
+  - `new_years_received`: '2026 202626' → ''
+- Internal Revenue Service (IRS) — Form W-2
+  - `new_years_received`: 'ty2023 202429; ty2024 202523; ty2025 202637; ty2025 202641' → ''
+- Internal Revenue Service (IRS) — Forms 1120, 1120F, 1120L, 1120- PC, 1120-RIC, 1120-REIT, 990-R (formerly 990), 990-RZ (formerly 990-EZ), 990-PF, 1120-C (formerly 990-C), 6765, 851, 1096, 990-N
+  - `years_available`: '(current); 2024; 2025; 2026; 202609; 202611; 202612; 202629; 202631' → '(current); 2024; 2025; 2026'
+  - `new_years_received`: '2026 202638; 2026 202639; 2026 202640; 2026 202641' → '2026 202642; 2026 202643; 2026 202644'
+- Internal Revenue Service (IRS) — Forms 941, 941PR, 941SS, 943, 943PR, 944, 944-SP, 944-PR, 944- SS
+  - `years_available`: '2025; 2026; 202608; 202609; 202611; 202612; 202629; 202631' → '2025; 2026'
+  - `new_years_received`: '2026 202638; 2026 202639; 2026 202640; 2026 202641' → '2026 202642; 2026 202643'
+- Internal Revenuw Service (IRS) — Form 1041-K1Beneficiary's Share of Income, Deductions, Credits
+  - `new_years_received`: '' → 'ty2025 202637'
+- National Center for Science and Engineering Statistics — Study of Earned Doctorates
+  - `years_available`: '2001-2017; 2023' → '2001-2017; 2021-2025; 2023; 2025'
+  - `new_years_received`: '' → '2021-2025 ; 2025'
+- Nielsen Consumer Spending — Nielsen Consumer Spending- Panel File
+  - `years_available`: '2026' → '2026; 202610'
+  - `new_years_received`: '' → '202610 202610'
+- Nielsen Consumer Spending — Nielsen Consumer Spending- Product File
+  - `years_available`: '2026' → '2026; 202610'
+  - `new_years_received`: '' → '202610 202610'
+- Nielsen Consumer Spending — Nielsen Consumer Spending- Purchase File
+  - `years_available`: '2026' → '2026; 202610'
+  - `new_years_received`: '' → '202610 202610'
+- Nielsen Consumer Spending — Nielsen Consumer Spending- Retailer File
+  - `years_available`: '2026' → '2026; 202610'
+  - `new_years_received`: '' → '202610 202610'
+- Safegraph — Safegraph Place Brand Info File
+  - `years_available`: '2023; 2024; 2024; 202409; 202410; 2025; 2026; 202606' → '2023; 2024; 2024; 202409; 202410; 2025; 2026; 202606; 202609; 202610; 202611'
+  - `new_years_received`: '2026 202609' → '202609 202609; 202610 202610; 202611 202611'
+- Safegraph — Safegraph Place Core POI File
+  - `years_available`: '2023; 2024; 2024; 202409; 202410; 2025; 2026; 202606' → '2023; 2024; 2024; 202409; 202410; 2025; 2026; 202606; 202610; 202611'
+  - `new_years_received`: '2026 202609' → '202610 202610; 202611 202611'
+- Safegraph — Safegraph Spend Patterns File
+  - `years_available`: '2019; 2020; 2021; 2022; 2023; 2024; 2024; 2025; 2026; 202604; 202605; 202606; 202607' → '2019; 2020; 2021; 2022; 2023; 2024; 2024; 2025; 2026; 202604; 202605; 202606; 202607; 202611'
+  - `new_years_received`: '2026 202609' → '202611 202611'
+- Safegraph — Safegraph Transaction Panel Summary File
+  - `new_years_received`: '2026 202609; 2026 202610' → ''
+- South Carolina Commission on Higher Education — Degree Data
+  - `years_available`: '2001-2021; 2001-2023; 2024' → '2001-2021; 2001-2023; 2017-2024; 2022-2024; 2024'
+  - `new_years_received`: '' → '2017-2024 ; 2022-2024'
+- South Carolina Commission on Higher Education — Demographic Data
+  - `years_available`: '2001-2021; 2001-2023; 2024' → '2001-2021; 2001-2023; 2017-2024; 2022-2024; 2024'
+  - `new_years_received`: '' → '2017-2024 ; 2022-2024'
+- South Carolina Commission on Higher Education — Enrollment Data
+  - `years_available`: '2001-2021; 2022-2023; 2024' → '2001-2021; 2017-2024; 2022-2023; 2022-2024; 2024'
+  - `new_years_received`: '' → '2017-2024 ; 2022-2024'
+- United States Postal Service — National Change of Address (NCOA)
+  - `new_years_received`: '2026 202610' → '2026 202611'
+- United States Postal Service — PO Boxes
+  - `new_years_received`: '2020-2026 202004- 202609' → ''
+- Utah (UT) — SNAP/TANF
+  - `new_years_received`: '2025' → ''
+
 ## 2026-11-15
 
 Compared [`data-file-inventory-2026-10-22.pdf`](snapshots/data-file-inventory-2026-10-22.pdf) (955 rows) to [`data-file-inventory-2026-11-15.pdf`](snapshots/data-file-inventory-2026-11-15.pdf) (968 rows).
