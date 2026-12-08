@@ -14,3 +14,4 @@ Every automated run of the monitor, whether or not the PDF changed. Newest entri
 - 2026-11-08: unchanged (sha256 344eba1a6140..., matches snapshots/data-file-inventory-2026-10-22.pdf)
 - 2026-11-15: diffed (13 added, 0 removed, 125 modified)
 - 2026-11-22: unchanged (sha256 c00d2517c981..., matches snapshots/data-file-inventory-2026-11-15.pdf)
+- 2026-12-08: PARSE ERROR -- 2 of 968 rows in snapshots/data-file-inventory-2026-12-08.pdf have an entity_type that doesn't loosely match any of ['Federal', 'State', 'Other', 'Third Party']: row 966: 'third-party', row 967: 'third-party'. This is almost always a stray header/footer/disclaimer line that slipped past the strippers and got forward-filled into entity_type (it sits in the leftmost column bucket) -- see the 'of50' bug in CHANGELOG.md for a real example. Refusing to trust this extraction.
